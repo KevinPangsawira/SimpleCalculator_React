@@ -1,0 +1,273 @@
+body{
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  min-width: 100vw;
+  align-items: center;
+  color: white;
+}
+
+
+.output-container .output{
+  /* background-color: hsla(0, 1%, 36%, 0.897); */
+  position: absolute;
+  bottom: 0;
+  font-size: 5rem;
+  padding: none;
+  overflow: hidden;
+  text-align: right;
+  color: white;
+  width: 95%;
+  margin-bottom: 0;
+  /* border: 1px solid black; */
+ 
+
+}
+button{
+  color: white;
+  background-color: grey;
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  font-size: 2em;
+  border: none;
+  
+}
+button:hover{
+  background-color: hsl(0, 0%, 22%);
+}
+.calculator-container{
+  background-color: hsla(0, 0%, 15%, 0.818);
+  min-width: 500px;
+  height: 790px;
+  
+}
+
+.output-container{
+  position: relative;
+  min-width: 100%;
+  height: 210px;
+  background-color: hsla(0, 1%, 36%, 0.897);
+overflow: hidden;
+  display: flex;
+  align-items: start;
+  margin-right: 15px;
+  /* border: 5px solid red; */
+
+  /* justify-self: center; */
+
+  
+}
+.input-container{
+  background-color: rgba(0, 0, 0, 0.774);
+  margin:auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  height: 540px;
+  padding: 30px;
+  padding-left: 35px;
+}
+.input-container button:nth-child(17), button:nth-child(18){
+ grid-column: span 2;
+ width: auto; /* ikut lebar kolum */
+ border-radius: 50px;
+ margin-right: 10px;
+ height: 80px;
+}
+
+.calculator-op{
+  background-color: hsla(39, 100%, 50%, 0.925);
+  transition: background-color 0.2s ease ;
+}
+.calculator-op:hover{
+  background-color: hsla(39, 100%, 50%, 0.644);
+}
+.calculator-support{
+  background-color: hsl(39, 68%, 30%);
+  transition: background-color 0.2s ease ;
+}
+.calculator-support:hover{
+  background-color: hsla(39, 71%, 42%, 0.805);
+}
+
+.history-list{
+  
+  font-size: 2.5em;
+  padding: 10px;
+  list-style: none;
+  margin-top: 0%;
+
+}
+.history{
+  position: relative;
+  overflow-y: auto;
+  overflow-x: auto;
+  max-height: 100%;
+  min-width: 150px;
+  
+  top: 0;
+  
+  
+/*   
+  border: 1px solid red; */ 
+}
+
+#send-Form{
+  border-radius: 25px;
+  height: 55px;
+  font-size: 30px;
+  padding: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  width: 150px;
+  margin-left: 187px;
+  margin-bottom: 30px;
+ background-color: hsla(0, 1%, 30%, 0.771);
+  
+}
+
+.ticket-form{
+  border: 1px solid white;
+  width: 800px;
+  margin: auto;
+  height: 600px;
+}
+
+hr{
+  width: 75%;
+  margin: 25px;
+  margin-bottom: 0px;
+  
+  
+}
+.input-ticket-container{
+  display: flex;
+  flex-direction: row;
+  font-size: 25px;
+  margin: auto;
+  padding-left: 10px;
+  /* border: 5px solid purple; */
+
+}
+
+.input-ticket-container-1{
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 450px;
+  margin-top: 15px;
+  margin-right: 25px;
+  /* line-height: 30px; */
+}
+.input-ticket-container-1-inner{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* border: 1px solid white; */
+  /* width: 200px; */
+
+}
+.input-ticket-container-1-inner label{
+  opacity: 0.5;
+  font-size: 20px;
+}
+
+.input-ticket-container-desc{
+  width: 50%;
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 500px;
+  margin-top: 15px;
+  
+  /* margin-bottom: 50px; */
+
+}
+
+
+.ticket-topic{
+  height: 50%;
+}
+
+.ticket-topic-inner{
+  border: 1px dashed white;
+  padding: 20px 20px;
+  line-height: 20px;
+}
+
+.ticket-topic-inner:focus{
+  border: 1px dashed orange;
+  
+}
+.ticket-topic-inner label:nth-of-type(2), label:nth-of-type(3){
+ font-size: 15px;
+ 
+}
+
+input[type='text']{
+
+  height: 30px;
+  margin-left: 0px;
+  /* border: 1px solid white; */
+  border-radius: 5px;
+  margin-right: 20px;
+  border-color: white;
+  outline: none;
+}
+
+
+input[type='email']{
+  width: 95%;
+  height: 30px;
+  border: 1px solid white;
+  border-radius: 5px;
+  outline: none;
+  
+}
+
+.input-ticket-container-1-inner input{
+  width: 90%;
+  
+}
+
+input[type='radio']{
+  vertical-align: middle;
+  transform: scale(0.5);
+  appearance: none; 
+  width: 15px;
+  height: 15px;
+  border: 1px solid white;
+  border-radius: 50%;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+input[type='radio']:checked {
+  background-color: orange;
+  border-color: white;
+}
+
+.ticket-topic-inner.highlight {
+  border-color: orange;
+}
+
+.help-submit{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  
+  /* border: 1px solid red; */
+  width: 80%;
+  margin: auto;
+  margin-top: 12%;
+}
+.help-submit p{
+  font-size: 20px;
+}
+.help-submit span{
+  opacity: 0.7;
+}
+
